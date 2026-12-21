@@ -14,7 +14,7 @@ students = client["school"]["students"]
 result = students.insert_one({"name": "Ravi", "age": 25, "city": "Chennai"})
 print("Inserted id:", result.inserted_id)
 
-# Read
+# Read test
 for s in students.find():
     print(s)
 
